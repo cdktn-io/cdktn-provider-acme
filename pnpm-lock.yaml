@@ -22,7 +22,7 @@ importers:
         version: 3.0.1
       '@cdktn/provider-project':
         specifier: ^0.9.0
-        version: 0.9.29(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))
+        version: 0.9.31(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))
       '@types/node':
         specifier: ^22
         version: 22.20.5
@@ -57,7 +57,7 @@ importers:
         specifier: ~5.9.0
         version: 5.9.73
       projen:
-        specifier: '>=0.104.0 <0.105.0'
+        specifier: '>=0.104.0 <0.104.28'
         version: 0.104.27(constructs@10.8.1)
       semver:
         specifier: ^7.5.3
@@ -133,12 +133,12 @@ packages:
   '@cdktn/provider-generator@0.25.0':
     resolution: {integrity: sha512-vsfQt0WtVota9y4DFMF7F7HrD9n8EvJyjJ1B2480I8b23PJXTldNBvfWoy8tPYKPKxjMdrrNCwCdOufc0dGypQ==}
 
-  '@cdktn/provider-project@0.9.29':
-    resolution: {integrity: sha512-eg6g+VEaZnMB/17ajYOsN0p5Bz9qlfygGFoQPdNEZgpEjwZbKPZlD8FNSiNVbwkJhdw7fYU0A+zC00FqrOYryA==}
+  '@cdktn/provider-project@0.9.31':
+    resolution: {integrity: sha512-0/zU+DAUcUU3DFXLUrCoh2lKKWTPyJQB+TPJ0w80lXorRiIP+UcCo5rypDke/tESAZh0gGEdQYnanfHEYYfiwg==}
     engines: {node: '>= 22.11.0'}
     peerDependencies:
       constructs: ^10.5.0
-      projen: ^0.104.27
+      projen: '>=0.104.27 <0.104.28'
     bundledDependencies:
       - change-case
       - fs-extra
@@ -1612,7 +1612,7 @@ snapshots:
       - jsii-rosetta
       - supports-color
 
-  '@cdktn/provider-project@0.9.29(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))':
+  '@cdktn/provider-project@0.9.31(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))':
     dependencies:
       constructs: 10.8.1
       projen: 0.104.27(constructs@10.8.1)
