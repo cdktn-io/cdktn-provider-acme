@@ -15,7 +15,7 @@
     },
     {
       "name": "@cdktn/provider-project",
-      "version": "^0.9.0",
+      "version": "^0.9.32",
       "type": "build"
     },
     {
@@ -25,12 +25,12 @@
     },
     {
       "name": "cdktn-cli",
-      "version": "^0.25.0",
+      "version": "^0.25.3",
       "type": "build"
     },
     {
       "name": "cdktn",
-      "version": "^0.25.0",
+      "version": "^0.25.3",
       "type": "build"
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "name": "cdktn",
-      "version": "^0.25.0",
+      "version": "^0.25.3",
       "type": "peer"
     },
     {
