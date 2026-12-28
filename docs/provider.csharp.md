@@ -4,7 +4,9 @@
 
 ### AcmeProvider <a name="AcmeProvider" id="@cdktn/provider-acme.provider.AcmeProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs acme}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs | acme}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.provider.AcmeProvider.Initializer"></a>
 
@@ -262,7 +264,7 @@ The construct id used in the generated config for the AcmeProvider to import.
 
 The id of the existing AcmeProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -452,7 +454,7 @@ new AcmeProviderConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.provider.AcmeProviderConfig.property.serverUrl">ServerUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#server_url AcmeProvider#server_url}. |
+| <code><a href="#@cdktn/provider-acme.provider.AcmeProviderConfig.property.serverUrl">ServerUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#server_url \| AcmeProvider#server_url}. |
 | <code><a href="#@cdktn/provider-acme.provider.AcmeProviderConfig.property.alias">Alias</a></code> | <code>string</code> | Alias name. |
 
 ---
@@ -465,7 +467,7 @@ public string ServerUrl { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#server_url AcmeProvider#server_url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#server_url | AcmeProvider#server_url}.
 
 ---
 
@@ -479,7 +481,7 @@ public string Alias { get; set; }
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#alias AcmeProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs#alias | AcmeProvider#alias}
 
 ---
 
