@@ -4,7 +4,9 @@
 
 ### Certificate <a name="Certificate" id="@cdktn/provider-acme.certificate.Certificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate acme_certificate}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate | acme_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.Certificate.Initializer"></a>
 
@@ -805,7 +807,7 @@ The construct id used in the generated config for the Certificate to import.
 
 The id of the existing Certificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1835,36 +1837,36 @@ const certificateConfig: certificate.CertificateConfig = { ... }
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.accountKeyPem">accountKeyPem</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#account_key_pem Certificate#account_key_pem}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certificateP12Password">certificateP12Password</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_p12_password Certificate#certificate_p12_password}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certificateRequestPem">certificateRequestPem</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_request_pem Certificate#certificate_request_pem}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certTimeout">certTimeout</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#cert_timeout Certificate#cert_timeout}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.commonName">commonName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#common_name Certificate#common_name}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.deactivateAuthorizations">deactivateAuthorizations</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#deactivate_authorizations Certificate#deactivate_authorizations}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.disableAuthoritativePropagation">disableAuthoritativePropagation</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#disable_authoritative_propagation Certificate#disable_authoritative_propagation}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.accountKeyPem">accountKeyPem</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#account_key_pem \| Certificate#account_key_pem}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certificateP12Password">certificateP12Password</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_p12_password \| Certificate#certificate_p12_password}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certificateRequestPem">certificateRequestPem</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_request_pem \| Certificate#certificate_request_pem}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.certTimeout">certTimeout</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#cert_timeout \| Certificate#cert_timeout}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.commonName">commonName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#common_name \| Certificate#common_name}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.deactivateAuthorizations">deactivateAuthorizations</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#deactivate_authorizations \| Certificate#deactivate_authorizations}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.disableAuthoritativePropagation">disableAuthoritativePropagation</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#disable_authoritative_propagation \| Certificate#disable_authoritative_propagation}. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.dnsChallenge">dnsChallenge</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge">CertificateDnsChallenge</a>[]</code> | dns_challenge block. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.httpChallenge">httpChallenge</a></code> | <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpChallenge">CertificateHttpChallenge</a></code> | http_challenge block. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.httpMemcachedChallenge">httpMemcachedChallenge</a></code> | <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpMemcachedChallenge">CertificateHttpMemcachedChallenge</a></code> | http_memcached_challenge block. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.httpS3Challenge">httpS3Challenge</a></code> | <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpS3Challenge">CertificateHttpS3Challenge</a></code> | http_s3_challenge block. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.httpWebrootChallenge">httpWebrootChallenge</a></code> | <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpWebrootChallenge">CertificateHttpWebrootChallenge</a></code> | http_webroot_challenge block. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#id Certificate#id}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.keyType">keyType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#key_type Certificate#key_type}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.minDaysDynamic">minDaysDynamic</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_dynamic Certificate#min_days_dynamic}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.minDaysRemaining">minDaysRemaining</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_remaining Certificate#min_days_remaining}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.mustStaple">mustStaple</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#must_staple Certificate#must_staple}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.preCheckDelay">preCheckDelay</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#pre_check_delay Certificate#pre_check_delay}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.preferredChain">preferredChain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#preferred_chain Certificate#preferred_chain}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.profile">profile</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#profile Certificate#profile}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.propagationWait">propagationWait</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#propagation_wait Certificate#propagation_wait}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.recursiveNameservers">recursiveNameservers</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#recursive_nameservers Certificate#recursive_nameservers}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.renewalInfoIgnoreRetryAfter">renewalInfoIgnoreRetryAfter</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_ignore_retry_after Certificate#renewal_info_ignore_retry_after}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.renewalInfoMaxSleep">renewalInfoMaxSleep</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_max_sleep Certificate#renewal_info_max_sleep}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.revokeCertificateOnDestroy">revokeCertificateOnDestroy</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_on_destroy Certificate#revoke_certificate_on_destroy}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.revokeCertificateReason">revokeCertificateReason</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_reason Certificate#revoke_certificate_reason}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.subjectAlternativeNames">subjectAlternativeNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#subject_alternative_names Certificate#subject_alternative_names}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#id \| Certificate#id}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.keyType">keyType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#key_type \| Certificate#key_type}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.minDaysDynamic">minDaysDynamic</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_dynamic \| Certificate#min_days_dynamic}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.minDaysRemaining">minDaysRemaining</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_remaining \| Certificate#min_days_remaining}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.mustStaple">mustStaple</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#must_staple \| Certificate#must_staple}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.preCheckDelay">preCheckDelay</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#pre_check_delay \| Certificate#pre_check_delay}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.preferredChain">preferredChain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#preferred_chain \| Certificate#preferred_chain}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.profile">profile</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#profile \| Certificate#profile}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.propagationWait">propagationWait</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#propagation_wait \| Certificate#propagation_wait}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.recursiveNameservers">recursiveNameservers</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#recursive_nameservers \| Certificate#recursive_nameservers}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.renewalInfoIgnoreRetryAfter">renewalInfoIgnoreRetryAfter</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_ignore_retry_after \| Certificate#renewal_info_ignore_retry_after}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.renewalInfoMaxSleep">renewalInfoMaxSleep</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_max_sleep \| Certificate#renewal_info_max_sleep}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.revokeCertificateOnDestroy">revokeCertificateOnDestroy</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_on_destroy \| Certificate#revoke_certificate_on_destroy}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.revokeCertificateReason">revokeCertificateReason</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_reason \| Certificate#revoke_certificate_reason}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.subjectAlternativeNames">subjectAlternativeNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#subject_alternative_names \| Certificate#subject_alternative_names}. |
 | <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.tlsChallenge">tlsChallenge</a></code> | <code><a href="#@cdktn/provider-acme.certificate.CertificateTlsChallenge">CertificateTlsChallenge</a></code> | tls_challenge block. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.useRenewalInfo">useRenewalInfo</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#use_renewal_info Certificate#use_renewal_info}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.validityDays">validityDays</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#validity_days Certificate#validity_days}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.useRenewalInfo">useRenewalInfo</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#use_renewal_info \| Certificate#use_renewal_info}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateConfig.property.validityDays">validityDays</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#validity_days \| Certificate#validity_days}. |
 
 ---
 
@@ -1946,7 +1948,7 @@ public readonly accountKeyPem: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#account_key_pem Certificate#account_key_pem}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#account_key_pem | Certificate#account_key_pem}.
 
 ---
 
@@ -1958,7 +1960,7 @@ public readonly certificateP12Password: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_p12_password Certificate#certificate_p12_password}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_p12_password | Certificate#certificate_p12_password}.
 
 ---
 
@@ -1970,7 +1972,7 @@ public readonly certificateRequestPem: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_request_pem Certificate#certificate_request_pem}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#certificate_request_pem | Certificate#certificate_request_pem}.
 
 ---
 
@@ -1982,7 +1984,7 @@ public readonly certTimeout: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#cert_timeout Certificate#cert_timeout}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#cert_timeout | Certificate#cert_timeout}.
 
 ---
 
@@ -1994,7 +1996,7 @@ public readonly commonName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#common_name Certificate#common_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#common_name | Certificate#common_name}.
 
 ---
 
@@ -2006,7 +2008,7 @@ public readonly deactivateAuthorizations: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#deactivate_authorizations Certificate#deactivate_authorizations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#deactivate_authorizations | Certificate#deactivate_authorizations}.
 
 ---
 
@@ -2018,7 +2020,7 @@ public readonly disableAuthoritativePropagation: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#disable_authoritative_propagation Certificate#disable_authoritative_propagation}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#disable_authoritative_propagation | Certificate#disable_authoritative_propagation}.
 
 ---
 
@@ -2032,7 +2034,7 @@ public readonly dnsChallenge: IResolvable | CertificateDnsChallenge[];
 
 dns_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#dns_challenge Certificate#dns_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#dns_challenge | Certificate#dns_challenge}
 
 ---
 
@@ -2046,7 +2048,7 @@ public readonly httpChallenge: CertificateHttpChallenge;
 
 http_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_challenge Certificate#http_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_challenge | Certificate#http_challenge}
 
 ---
 
@@ -2060,7 +2062,7 @@ public readonly httpMemcachedChallenge: CertificateHttpMemcachedChallenge;
 
 http_memcached_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_memcached_challenge Certificate#http_memcached_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_memcached_challenge | Certificate#http_memcached_challenge}
 
 ---
 
@@ -2074,7 +2076,7 @@ public readonly httpS3Challenge: CertificateHttpS3Challenge;
 
 http_s3_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_s3_challenge Certificate#http_s3_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_s3_challenge | Certificate#http_s3_challenge}
 
 ---
 
@@ -2088,7 +2090,7 @@ public readonly httpWebrootChallenge: CertificateHttpWebrootChallenge;
 
 http_webroot_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_webroot_challenge Certificate#http_webroot_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#http_webroot_challenge | Certificate#http_webroot_challenge}
 
 ---
 
@@ -2100,7 +2102,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#id Certificate#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#id | Certificate#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2115,7 +2117,7 @@ public readonly keyType: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#key_type Certificate#key_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#key_type | Certificate#key_type}.
 
 ---
 
@@ -2127,7 +2129,7 @@ public readonly minDaysDynamic: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_dynamic Certificate#min_days_dynamic}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_dynamic | Certificate#min_days_dynamic}.
 
 ---
 
@@ -2139,7 +2141,7 @@ public readonly minDaysRemaining: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_remaining Certificate#min_days_remaining}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#min_days_remaining | Certificate#min_days_remaining}.
 
 ---
 
@@ -2151,7 +2153,7 @@ public readonly mustStaple: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#must_staple Certificate#must_staple}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#must_staple | Certificate#must_staple}.
 
 ---
 
@@ -2163,7 +2165,7 @@ public readonly preCheckDelay: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#pre_check_delay Certificate#pre_check_delay}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#pre_check_delay | Certificate#pre_check_delay}.
 
 ---
 
@@ -2175,7 +2177,7 @@ public readonly preferredChain: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#preferred_chain Certificate#preferred_chain}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#preferred_chain | Certificate#preferred_chain}.
 
 ---
 
@@ -2187,7 +2189,7 @@ public readonly profile: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#profile Certificate#profile}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#profile | Certificate#profile}.
 
 ---
 
@@ -2199,7 +2201,7 @@ public readonly propagationWait: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#propagation_wait Certificate#propagation_wait}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#propagation_wait | Certificate#propagation_wait}.
 
 ---
 
@@ -2211,7 +2213,7 @@ public readonly recursiveNameservers: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#recursive_nameservers Certificate#recursive_nameservers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#recursive_nameservers | Certificate#recursive_nameservers}.
 
 ---
 
@@ -2223,7 +2225,7 @@ public readonly renewalInfoIgnoreRetryAfter: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_ignore_retry_after Certificate#renewal_info_ignore_retry_after}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_ignore_retry_after | Certificate#renewal_info_ignore_retry_after}.
 
 ---
 
@@ -2235,7 +2237,7 @@ public readonly renewalInfoMaxSleep: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_max_sleep Certificate#renewal_info_max_sleep}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#renewal_info_max_sleep | Certificate#renewal_info_max_sleep}.
 
 ---
 
@@ -2247,7 +2249,7 @@ public readonly revokeCertificateOnDestroy: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_on_destroy Certificate#revoke_certificate_on_destroy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_on_destroy | Certificate#revoke_certificate_on_destroy}.
 
 ---
 
@@ -2259,7 +2261,7 @@ public readonly revokeCertificateReason: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_reason Certificate#revoke_certificate_reason}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#revoke_certificate_reason | Certificate#revoke_certificate_reason}.
 
 ---
 
@@ -2271,7 +2273,7 @@ public readonly subjectAlternativeNames: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#subject_alternative_names Certificate#subject_alternative_names}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#subject_alternative_names | Certificate#subject_alternative_names}.
 
 ---
 
@@ -2285,7 +2287,7 @@ public readonly tlsChallenge: CertificateTlsChallenge;
 
 tls_challenge block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#tls_challenge Certificate#tls_challenge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#tls_challenge | Certificate#tls_challenge}
 
 ---
 
@@ -2297,7 +2299,7 @@ public readonly useRenewalInfo: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#use_renewal_info Certificate#use_renewal_info}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#use_renewal_info | Certificate#use_renewal_info}.
 
 ---
 
@@ -2309,7 +2311,7 @@ public readonly validityDays: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#validity_days Certificate#validity_days}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#validity_days | Certificate#validity_days}.
 
 ---
 
@@ -2327,9 +2329,9 @@ const certificateDnsChallenge: certificate.CertificateDnsChallenge = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.provider">provider</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#provider Certificate#provider}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.config">config</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#config Certificate#config}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.matchDomains">matchDomains</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#match_domains Certificate#match_domains}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.provider">provider</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#provider \| Certificate#provider}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.config">config</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#config \| Certificate#config}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateDnsChallenge.property.matchDomains">matchDomains</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#match_domains \| Certificate#match_domains}. |
 
 ---
 
@@ -2341,7 +2343,7 @@ public readonly provider: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#provider Certificate#provider}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#provider | Certificate#provider}.
 
 ---
 
@@ -2353,7 +2355,7 @@ public readonly config: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#config Certificate#config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#config | Certificate#config}.
 
 ---
 
@@ -2365,7 +2367,7 @@ public readonly matchDomains: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#match_domains Certificate#match_domains}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#match_domains | Certificate#match_domains}.
 
 ---
 
@@ -2383,8 +2385,8 @@ const certificateHttpChallenge: certificate.CertificateHttpChallenge = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpChallenge.property.port">port</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port Certificate#port}. |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpChallenge.property.proxyHeader">proxyHeader</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#proxy_header Certificate#proxy_header}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpChallenge.property.port">port</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port \| Certificate#port}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpChallenge.property.proxyHeader">proxyHeader</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#proxy_header \| Certificate#proxy_header}. |
 
 ---
 
@@ -2396,7 +2398,7 @@ public readonly port: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port Certificate#port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port | Certificate#port}.
 
 ---
 
@@ -2408,7 +2410,7 @@ public readonly proxyHeader: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#proxy_header Certificate#proxy_header}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#proxy_header | Certificate#proxy_header}.
 
 ---
 
@@ -2426,7 +2428,7 @@ const certificateHttpMemcachedChallenge: certificate.CertificateHttpMemcachedCha
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpMemcachedChallenge.property.hosts">hosts</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#hosts Certificate#hosts}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpMemcachedChallenge.property.hosts">hosts</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#hosts \| Certificate#hosts}. |
 
 ---
 
@@ -2438,7 +2440,7 @@ public readonly hosts: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#hosts Certificate#hosts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#hosts | Certificate#hosts}.
 
 ---
 
@@ -2456,7 +2458,7 @@ const certificateHttpS3Challenge: certificate.CertificateHttpS3Challenge = { ...
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpS3Challenge.property.s3Bucket">s3Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#s3_bucket Certificate#s3_bucket}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpS3Challenge.property.s3Bucket">s3Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#s3_bucket \| Certificate#s3_bucket}. |
 
 ---
 
@@ -2468,7 +2470,7 @@ public readonly s3Bucket: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#s3_bucket Certificate#s3_bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#s3_bucket | Certificate#s3_bucket}.
 
 ---
 
@@ -2486,7 +2488,7 @@ const certificateHttpWebrootChallenge: certificate.CertificateHttpWebrootChallen
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpWebrootChallenge.property.directory">directory</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#directory Certificate#directory}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateHttpWebrootChallenge.property.directory">directory</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#directory \| Certificate#directory}. |
 
 ---
 
@@ -2498,7 +2500,7 @@ public readonly directory: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#directory Certificate#directory}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#directory | Certificate#directory}.
 
 ---
 
@@ -2516,7 +2518,7 @@ const certificateTlsChallenge: certificate.CertificateTlsChallenge = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-acme.certificate.CertificateTlsChallenge.property.port">port</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port Certificate#port}. |
+| <code><a href="#@cdktn/provider-acme.certificate.CertificateTlsChallenge.property.port">port</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port \| Certificate#port}. |
 
 ---
 
@@ -2528,13 +2530,15 @@ public readonly port: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port Certificate#port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/vancluever/acme/3.8.1/docs/resources/certificate#port | Certificate#port}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CertificateDnsChallengeList <a name="CertificateDnsChallengeList" id="@cdktn/provider-acme.certificate.CertificateDnsChallengeList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateDnsChallengeList.Initializer"></a>
 
@@ -2695,6 +2699,8 @@ public readonly internalValue: IResolvable | CertificateDnsChallenge[];
 
 
 ### CertificateDnsChallengeOutputReference <a name="CertificateDnsChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateDnsChallengeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateDnsChallengeOutputReference.Initializer"></a>
 
@@ -3043,6 +3049,8 @@ public readonly internalValue: IResolvable | CertificateDnsChallenge;
 
 ### CertificateHttpChallengeOutputReference <a name="CertificateHttpChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateHttpChallengeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateHttpChallengeOutputReference.Initializer"></a>
 
 ```typescript
@@ -3350,6 +3358,8 @@ public readonly internalValue: CertificateHttpChallenge;
 
 ### CertificateHttpMemcachedChallengeOutputReference <a name="CertificateHttpMemcachedChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateHttpMemcachedChallengeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateHttpMemcachedChallengeOutputReference.Initializer"></a>
 
 ```typescript
@@ -3620,6 +3630,8 @@ public readonly internalValue: CertificateHttpMemcachedChallenge;
 
 
 ### CertificateHttpS3ChallengeOutputReference <a name="CertificateHttpS3ChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateHttpS3ChallengeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateHttpS3ChallengeOutputReference.Initializer"></a>
 
@@ -3892,6 +3904,8 @@ public readonly internalValue: CertificateHttpS3Challenge;
 
 ### CertificateHttpWebrootChallengeOutputReference <a name="CertificateHttpWebrootChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateHttpWebrootChallengeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateHttpWebrootChallengeOutputReference.Initializer"></a>
 
 ```typescript
@@ -4162,6 +4176,8 @@ public readonly internalValue: CertificateHttpWebrootChallenge;
 
 
 ### CertificateTlsChallengeOutputReference <a name="CertificateTlsChallengeOutputReference" id="@cdktn/provider-acme.certificate.CertificateTlsChallengeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-acme.certificate.CertificateTlsChallengeOutputReference.Initializer"></a>
 
